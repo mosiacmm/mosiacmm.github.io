@@ -7,20 +7,19 @@ author:
   avatar_url: https://ui-avatars.com/api/?name=KKT
   biography: ကျွန်တော် အေမီသည် နိုင်ငံတကာဆက်ဆံရေးနှင့် ဘွဲ့ရရှိထားပြီး လူမှုသိပ္ပံနှင့် ဆက်စက်သော ဆောင်းပါးများကို ရေးသားနေပါသည်။ Gender တန်းတူညီမျှရေး၊ အသိအမှတ်ပြု မခံရသော လူမျိုးစုများ အခွင့်အရေးနှင့် ညီညွတ်သဟဇာတရှိသော လူ့အဖွဲ့အစည်း ပေါ်ပေါက်လာရေးတို့အပေါ်တွင် စိတ်ပါဝင်စားစွာ ပါဝင်ဆောင်ရွက်လျက်ရှိပါသည်။
 date: 2026-12-01 
-categories: [Myanmar,Own Bodies,Women,MosaicVoices]
+categories: [Myanmar,OwnBodies,Women,MosaicVoices]
 tags: [MosaicVoices, Blog]
 pin: false
 math: true
 mermaid: true
 image:
-  path: /../../assets/img/blog/posts/2026-12-01-myanmar-women-body-ayeme/2026_12_01_myanmar_women_ayeme .jpeg
+  path: /../../assets/img/blog/posts/2026-12-01-myanmar-women-body-ayeme/2026_12_01_myanmar_women_ayeme.jpeg
   lqip: data:image/webp;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSDIAAAARL0AmbZurmr57yyIiqE8oiG0bejIYEQTgqiDA9vqnsUSI6H+oAERp2HZ65qP/VIAWAFZQOCBCAAAA8AEAnQEqEAAIAAVAfCWkAALp8sF8rgRgAP7o9FDvMCkMde9PK7euH5M1m6VWoDXf2FkP3BqV0ZYbO6NA/VFIAAAA
   alt: Responsive rendering of Chirpy theme on multiple devices.
 heroimage: 
   path: https://images.unsplash.com/photo-1629753908080-e8551ac57b8d?q=80&w=3500&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
   lqip: data:image/webp;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSDIAAAARL0AmbZurmr57yyIiqE8oiG0bejIYEQTgqiDA9vqnsUSI6H+oAERp2HZ65qP/VIAWAFZQOCBCAAAA8AEAnQEqEAAIAAVAfCWkAALp8sF8rgRgAP7o9FDvMCkMde9PK7euH5M1m6VWoDXf2FkP3BqV0ZYbO6NA/VFIAAAA
   alt: Responsive rendering of Chirpy theme on multiple devices.
-
 ---
 ၂၀၂၆ နှစ်ဆန်း အပြည်ပြည်ဆိုင်ရာတရားရုံး (ICJ)မှာ ရိုဟင်ဂျာအရေး ဒုတိယအကြိမ် ကြားနာတော့  အမျိုး၊ ဘာသာ၊ သာသနာ စောင့်ရှောက်သူတွေ ရန်ကုန်၊ မန္တလေးလို မြို့ကြီးတွေမှာ ပြန်ပြီး စုဝေးလာကြပါတယ်။  ဒါဟာ ၂၀၂၁ နွေဦးတော်လှန်ရေး နောက်ပိုင်းမှာ မ.ဘ.သ တွေကို လူမြင်ကွင်းမှာ ပထမဆုံး တွေ့မြင်ခဲ့ရတာပါ။ မြန်မာနိုင်ငံရဲ့ ထိလွယ်ရှလွယ်အဖြစ်ဆုံဲး လူမျိုးရေး၊ ဘာသာရေး ခွဲခြားမှုတွေ တဖန် ပြန်အစပျိုးလာတာနဲ့အတူ အမျိုးစစ်မှုကို ထိန်းသိမ်းဖို့ဆိုတဲ့ ကြွေးကြော်သံလည်း တစတစ ပိုကြားလာရပါတယ်။ 
 
@@ -59,6 +58,7 @@ heroimage:
 ဒါ့ကြောင့် အမျိုးသားရေး လှုပ်ရှားမှုနောက်ကို သံယောင်လိုက်မယ့် ဖီးမေးနစ်ဝါဒက အဓိပ္ပါယ်မရှိပါဘူး။ လူမျိုးရေး၊ ဘာသာရေးခွဲခြားမှု racism နဲ့ ဖိုဝါဒ တိုက်ဖျက်ရေးက မြန်မာနိုင်ငံက ဖီးမေးနစ် အဖွဲ့အစည်းတွေ မှာ ထပ်မံထည့်သွင်းသင့်တဲ့ agenda တစ်ခုဖြစ်ပါတယ်။ မြန်မာအမျိုးသမီးတွေရဲ့ စုဖွဲ့မှု မူဘောင်ကလည်း အစွန်းရောက် အမျိုးသားရေးဝါဒကို သတိပြု ကာကွယ်သင့်သလို ၁၃၅ မျိုးရဲ့ပြင်ပက အသိအမှတ်ပြုမခံရတဲ့ လူမျိုးစုတွေရဲ့ ပါဝင်မှုကို အလေးထားသင့်ပါတယ်။
 
 ပြည်တွင်းမှာ တဖန်ပြန် အစပျိုးလာနေတဲ့ လူမျိုးရေး၊ ဘာသာရေး ခွဲခြားမှုလှိုင်းဟာ အမျိုးသမီးတွေအပေါ် သက်ရောက်မှု ကြီးကြီးမားမား ရှိနေပါတယ်။ မြန်မာအမျိုးသမီးတွေရဲ့ လိင်ပိုင်းဆိုင်ရာနဲ့ မျိုးပွားမှုဆိုင်ရာ အခွင့်အရေးဟာ အစွန်းရောက် အမျိုးသားရေး လှုပ်ရှားမှုတွေရဲ့ လက်ဝေခံ မဟုတ်ပါဘူး။ မြန်မာအမျိုးသမီး တွေရဲ့ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်သာ ဖြစ်ပါတယ်။
+
 ---
 
 
