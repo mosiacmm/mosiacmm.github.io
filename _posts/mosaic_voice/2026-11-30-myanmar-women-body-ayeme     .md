@@ -13,13 +13,14 @@ pin: false
 math: true
 mermaid: true
 image:
-  path: /../../assets/img/blog/posts/2026-11-30-myanmar-women-body-ayeme /2026-11-30-myanmar-women-body-ayeme.jpeg
+  path: /../../assets/img/blog/posts/2026-11-30-myanmar-women-body-ayeme     /2026_11_30_myanmar_women_ayeme .jpeg
   lqip: data:image/webp;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSDIAAAARL0AmbZurmr57yyIiqE8oiG0bejIYEQTgqiDA9vqnsUSI6H+oAERp2HZ65qP/VIAWAFZQOCBCAAAA8AEAnQEqEAAIAAVAfCWkAALp8sF8rgRgAP7o9FDvMCkMde9PK7euH5M1m6VWoDXf2FkP3BqV0ZYbO6NA/VFIAAAA
   alt: Responsive rendering of Chirpy theme on multiple devices.
 heroimage: 
   path: https://images.unsplash.com/photo-1629753908080-e8551ac57b8d?q=80&w=3500&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
   lqip: data:image/webp;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSDIAAAARL0AmbZurmr57yyIiqE8oiG0bejIYEQTgqiDA9vqnsUSI6H+oAERp2HZ65qP/VIAWAFZQOCBCAAAA8AEAnQEqEAAIAAVAfCWkAALp8sF8rgRgAP7o9FDvMCkMde9PK7euH5M1m6VWoDXf2FkP3BqV0ZYbO6NA/VFIAAAA
   alt: Responsive rendering of Chirpy theme on multiple devices.
+
 ---
 ၂၀၂၆ နှစ်ဆန်း အပြည်ပြည်ဆိုင်ရာတရားရုံး (ICJ) မှာ ရိုဟင်ဂျာအရေး ဒုတိယအကြိမ် ကြားနာတော့  အမျိုး၊ ဘာသာ၊ သာသနာ စောင့်ရှောက်သူတွေ ရန်ကုန်၊ မန္တလေးလို မြို့ကြီးတွေမှာ ပြန်ပြီး စုဝေးလာကြပါတယ်။  ဒါဟာ ၂၀၂၁ နွေဦးတော်လှန်ရေး နောက်ပိုင်းမှာ မ.ဘ.သ တွေကို လူမြင်ကွင်းမှာ ပထမဆုံး တွေ့မြင်ခဲ့ရတာပါ။ မြန်မာနိုင်ငံရဲ့ ထိလွယ်ရှလွယ်အဖြစ်ဆုံဲး လူမျိုးရေး၊ ဘာသာရေး ခွဲခြားမှုတွေ တဖန် ပြန်အစပျိုးလာတာနဲ့အတူ အမျိုးစစ်မှုကို ထိန်းသိမ်းဖို့ဆိုတဲ့ ကြွေးကြော်သံလည်း တစတစ ပိုကြားလာရပါတယ်။ 
 
