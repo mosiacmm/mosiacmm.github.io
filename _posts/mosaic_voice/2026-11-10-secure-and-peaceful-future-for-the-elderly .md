@@ -1,5 +1,4 @@
 ---
-
 layout: blog_details
 title: သက်ကြီးရွယ်အိုများအတွက် လုံခြုံအေးချမ်းတဲ့ အနာဂတ်
 description: သက်ကြီးရွယ်အိုများကို ထောက်ပံ့ခြင်းသည် အလှူအတန်းတရပ် မဟုတ်ပါ။ တစ်ဘဝ လုံး လူ့အဖွဲ့အစည်းအတွက် အလုပ်လုပ်ပေးခဲ့သူများ၏ အခြေခံအခွင့်အရေးနှင့် လူမှုဂုဏ်သိက္ခာကို ပြန်လည် ကာကွယ်ပေးခြင်းဖြစ်သည်။
@@ -8,13 +7,13 @@ author:
   avatar_url: https://ui-avatars.com/api/?name=AM
   biography: ကလောင်အမည် တေးအိမ်ဖြစ်ပြီး အမည်ရင်း မှာ ဗိုလ်ဗိုလ်ကျော် ဖြစ်ပါသည်။ မိမိကိုယ်တိုင် LGBT rights, Feminist Rights များကို လေ့လာဆည်းပူနေသူ တစ်ဦး ဖြစ်သလို ဝတ္ထုများ၊ ဆောင်းပါးများကို MI radio drama , UWPI ပဋိပက္ခဖြေရှင်းခြင်း အက် ဆေးများ ၊  Purple Feminist တို့တွင် ရေးသားဖူးပါသည် ။ 	 
 date: 2026-11-10
-categories: [peaceful,secure,future,elderly,MosaicVoices]
+categories: [peaceful,future,elderly,MosaicVoices]
 tags: [MosaicVoices, Blog]
 pin: false
 math: true
 mermaid: true
 image:
-  path: /../../assets/img/blog/posts/2026-11-10-secure-and-peaceful -future-for-the-elderly/secure_and_peaceful _future_for_the _elderly.jpg
+  path: /../../assets/img/blog/posts/2026-11-10-secure-and-peaceful -future-for-the-elderly/secure_and_peaceful_future_for_the_elderly.jpg
   lqip: data:image/webp;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSDIAAAARL0AmbZurmr57yyIiqE8oiG0bejIYEQTgqiDA9vqnsUSI6H+oAERp2HZ65qP/VIAWAFZQOCBCAAAA8AEAnQEqEAAIAAVAfCWkAALp8sF8rgRgAP7o9FDvMCkMde9PK7euH5M1m6VWoDXf2FkP3BqV0ZYbO6NA/VFIAAAA
   alt: Responsive rendering of Chirpy theme on multiple devices.
 heroimage: 
