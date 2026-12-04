@@ -9,7 +9,7 @@ author:
   biography: ကျွန်တော် အေမီသည် နိုင်ငံတကာဆက်ဆံရေးနှင့် ဘွဲ့ရရှိထားပြီး လူမှုသိပ္ပံနှင့် ဆက်စက်သော ဆောင်းပါးများကို ရေးသားနေပါသည်။ Gender တန်းတူညီမျှရေး၊ အသိအမှတ်ပြု မခံရသော လူမျိုးစုများ အခွင့်အရေးနှင့် ညီညွတ်သဟဇာတရှိသော လူ့အဖွဲ့အစည်း ပေါ်ပေါက်လာရေးတို့အပေါ်တွင် စိတ်ပါဝင်စားစွာ ပါဝင်ဆောင်ရွက်လျက်ရှိပါသည်။
 date: 2026-12-04 
 categories: [Myanmar,OwnBodies,Women,MosaicVoices]
-tags: [MosaicVoices,Blog]
+tags: [MosaicVoices, Blog]
 pin: false
 math: true
 mermaid: true
