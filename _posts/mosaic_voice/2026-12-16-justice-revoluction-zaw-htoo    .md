@@ -14,7 +14,7 @@ pin: false
 math: true
 mermaid: true
 image:
-  path: /../../assets/img/blog/posts/justice_revoluction_zaw_htoo    .jpg
+  path: /../../assets/img/blog/posts/2026-12-16-justice-revoluction-zaw-htoo    /justice_revoluction_zaw_htoo    .jpg
   lqip: data:image/webp;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSDIAAAARL0AmbZurmr57yyIiqE8oiG0bejIYEQTgqiDA9vqnsUSI6H+oAERp2HZ65qP/VIAWAFZQOCBCAAAA8AEAnQEqEAAIAAVAfCWkAALp8sF8rgRgAP7o9FDvMCkMde9PK7euH5M1m6VWoDXf2FkP3BqV0ZYbO6NA/VFIAAAA
   alt: Responsive rendering of Chirpy theme on multiple devices.
 heroimage: 
